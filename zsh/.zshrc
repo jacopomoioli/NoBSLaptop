@@ -1,5 +1,4 @@
 # The following lines were added by compinstall
-
 zstyle ':completion:*' completer _complete _ignored
 zstyle :compinstall filename '/home/jaco/.zshrc'
 
@@ -20,3 +19,5 @@ alias vi='nvim'
 
 alias pbcopy='xclip -selection clipboard'
 alias pbpaste='xclip -selection clipboard -o'
+
+PS1='%F{blue}%~ %(?.%F{green}.%F{red})%#%f '
