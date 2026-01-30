@@ -38,7 +38,7 @@ exec --no-startup-id nm-applet
 exec --no-startup-id setxkbmap it
 exec --no-startup-id networkmgr
 
-exec --no-startup-id picom
+exec --no-startup-id picom --backend glx
 exec --no-startup-id dunst
 
 # Use pactl to adjust volume in PulseAudio.
@@ -49,9 +49,9 @@ bindsym XF86AudioMute exec --no-startup-id pactl set-sink-mute @DEFAULT_SINK@ to
 bindsym XF86AudioMicMute exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle && $refresh_i3status
 
 # Aumenta luminosità
-bindsym XF86MonBrightnessUp exec --no-startup-id backlight +10
+bindsym XF86MonBrightnessUp exec --no-startup-id light -A 5
 # Abbassa luminosità
-bindsym XF86MonBrightnessDown exec --no-startup-id backlight -10		
+bindsym XF86MonBrightnessDown exec --no-startup-id light -U 5		
 
 # Use Mouse+$mod to drag floating windows to their wanted position
 floating_modifier $mod
@@ -210,4 +210,4 @@ gaps inner 10
 gaps outer 5
 
 # wallpaper
-exec_always --no-startup-id feh --bg-fill /home/jaco/Images/bsd.png
+exec_always --no-startup-id feh --bg-fill /home/jaco/Pictures/Cosmos02.jpg
