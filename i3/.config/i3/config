@@ -53,6 +53,9 @@ bindsym XF86MonBrightnessUp exec --no-startup-id backlight +10
 # Abbassa luminosità
 bindsym XF86MonBrightnessDown exec --no-startup-id backlight -10		
 
+# Flameshot
+bindsym Print exec --no-startup-id flameshot gui
+
 # Use Mouse+$mod to drag floating windows to their wanted position
 floating_modifier $mod
 
